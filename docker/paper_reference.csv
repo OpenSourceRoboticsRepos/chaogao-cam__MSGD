@@ -1,0 +1,25 @@
+# Approximate SS error [m^2] at iteration 100, read by eye from the plots in
+# C. Gao, "Signal maps for smartphone localisation", UCAM-CL-TR-901 (2017),
+# Appendix A, Figures A.9-A.12 (the extended version of the ICRA 2017 MSGD paper;
+# the ICRA paper's own figures show a subset of these). g2o = Gauss-Newton
+# (gn_var_cholmod) on the graph with odometry constraints. "-" = not readable.
+dataset,msgd_paper,g2o_paper
+WGB2a-1,1.0,58
+WGB2a-2,0.28,-
+WGB2a-3,0.85,10
+WGB2a-4,0.6,62
+WGB1-1,1.25,7
+WGB1-2,1.2,-
+WGB1-3,1.1,-
+WGB1-4,0.9,65
+WGB1-5,1.45,2.9
+WGB2-1,2.9,4.1
+WGB2-2,1.0,40
+WGB2-3,3.4,112
+WGB2-4,1.1,35
+ENG-1,0.07,0.8
+ENG-2,0.55,2.5
+RUTH-1,4.2,-
+RUTH-2,1.0,-
+KX-1,5.2,9
+KX-2,8.5,-
